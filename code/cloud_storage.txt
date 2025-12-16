@@ -1,0 +1,4 @@
+2025-12-16 06:46:03, Temperature: 39°C, ALERT
+2025-12-16 06:46:09, Temperature: 36°C, ALERT
+2025-12-16 06:46:15, Temperature: 42°C, ALERT
+2025-12-16 06:46:18, Temperature: 36°C, ALERT
